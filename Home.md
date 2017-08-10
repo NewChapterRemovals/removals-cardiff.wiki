@@ -6,3 +6,5 @@ So I would basically build a site for a local removal company using wordpress bu
 
 ## [Removals Cardiff](https://newchapterremovals.co.uk)
 I have been working with my [Removals Cardiff](https://newchapterremovals.co.uk) client for nearly a year and I have gotten loads of business for that company, but recently things have slowed down. I have found that the two most important phrases to rank for were Cardiff Removals and Removals Cardiff. 
+
+![Removals Cardiff](https://newchapterremovals.co.uk/wp-content/uploads/2016/05/removals-cardiff1.png)
